@@ -1,0 +1,7 @@
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+__pycache__/
+.DS_Store
+walkthrough.pdf
